@@ -1,0 +1,21 @@
+meta {
+  name: News Articles
+  type: http
+  seq: 3
+}
+
+get {
+  url: https://newsapi.org/v2/everything?q=tesla&from=2025-03-22&sortBy=publishedAt
+  body: none
+  auth: inherit
+}
+
+params:query {
+  q: tesla
+  from: 2025-03-22
+  sortBy: publishedAt
+}
+
+settings {
+  encodeUrl: true
+}

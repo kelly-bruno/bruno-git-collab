@@ -1,7 +1,7 @@
 meta {
   name: echo-bruno-env
   type: http
-  seq: 1
+  seq: 2
 }
 
 post {
@@ -10,6 +10,6 @@ post {
   auth: inherit
 }
 
-script:pre-request {
-  console.log('This is my first Bruno script');
+settings {
+  encodeUrl: true
 }
